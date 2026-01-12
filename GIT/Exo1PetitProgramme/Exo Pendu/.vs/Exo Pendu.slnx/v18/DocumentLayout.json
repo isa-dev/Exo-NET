@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\desim\\OneDrive\\Bureau\\GIT\\Exo1PetitProgramme\\Exo Pendu\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AC63B8B9-C88D-4118-A224-D3D350938A37}|Exo Pendu.csproj|c:\\users\\desim\\onedrive\\bureau\\git\\exo1petitprogramme\\exo pendu\\classes\\pendu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC63B8B9-C88D-4118-A224-D3D350938A37}|Exo Pendu.csproj|solutionrelative:classes\\pendu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC63B8B9-C88D-4118-A224-D3D350938A37}|Exo Pendu.csproj|c:\\users\\desim\\onedrive\\bureau\\git\\exo1petitprogramme\\exo pendu\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC63B8B9-C88D-4118-A224-D3D350938A37}|Exo Pendu.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Pendu.cs",
+              "DocumentMoniker": "C:\\Users\\desim\\OneDrive\\Bureau\\GIT\\Exo1PetitProgramme\\Exo Pendu\\Classes\\Pendu.cs",
+              "RelativeDocumentMoniker": "Classes\\Pendu.cs",
+              "ToolTip": "C:\\Users\\desim\\OneDrive\\Bureau\\GIT\\Exo1PetitProgramme\\Exo Pendu\\Classes\\Pendu.cs",
+              "RelativeToolTip": "Classes\\Pendu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T08:07:01.265Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\desim\\OneDrive\\Bureau\\GIT\\Exo1PetitProgramme\\Exo Pendu\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\desim\\OneDrive\\Bureau\\GIT\\Exo1PetitProgramme\\Exo Pendu\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T08:02:33.381Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

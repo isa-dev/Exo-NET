@@ -1,0 +1,14 @@
+C:\Users\desim\OneDrive\Bureau\GIT\Exo1PetitProgramme\Exo1PetitProgramme\bin\Debug\net10.0\Exo1PetitProgramme.exe
+C:\Users\desim\OneDrive\Bureau\GIT\Exo1PetitProgramme\Exo1PetitProgramme\bin\Debug\net10.0\Exo1PetitProgramme.deps.json
+C:\Users\desim\OneDrive\Bureau\GIT\Exo1PetitProgramme\Exo1PetitProgramme\bin\Debug\net10.0\Exo1PetitProgramme.runtimeconfig.json
+C:\Users\desim\OneDrive\Bureau\GIT\Exo1PetitProgramme\Exo1PetitProgramme\bin\Debug\net10.0\Exo1PetitProgramme.dll
+C:\Users\desim\OneDrive\Bureau\GIT\Exo1PetitProgramme\Exo1PetitProgramme\bin\Debug\net10.0\Exo1PetitProgramme.pdb
+C:\Users\desim\OneDrive\Bureau\GIT\Exo1PetitProgramme\Exo1PetitProgramme\obj\Debug\net10.0\Exo1PetitProgramme.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\desim\OneDrive\Bureau\GIT\Exo1PetitProgramme\Exo1PetitProgramme\obj\Debug\net10.0\Exo1PetitProgramme.AssemblyInfoInputs.cache
+C:\Users\desim\OneDrive\Bureau\GIT\Exo1PetitProgramme\Exo1PetitProgramme\obj\Debug\net10.0\Exo1PetitProgramme.AssemblyInfo.cs
+C:\Users\desim\OneDrive\Bureau\GIT\Exo1PetitProgramme\Exo1PetitProgramme\obj\Debug\net10.0\Exo1PetitProgramme.csproj.CoreCompileInputs.cache
+C:\Users\desim\OneDrive\Bureau\GIT\Exo1PetitProgramme\Exo1PetitProgramme\obj\Debug\net10.0\Exo1PetitProgramme.dll
+C:\Users\desim\OneDrive\Bureau\GIT\Exo1PetitProgramme\Exo1PetitProgramme\obj\Debug\net10.0\refint\Exo1PetitProgramme.dll
+C:\Users\desim\OneDrive\Bureau\GIT\Exo1PetitProgramme\Exo1PetitProgramme\obj\Debug\net10.0\Exo1PetitProgramme.pdb
+C:\Users\desim\OneDrive\Bureau\GIT\Exo1PetitProgramme\Exo1PetitProgramme\obj\Debug\net10.0\Exo1PetitProgramme.genruntimeconfig.cache
+C:\Users\desim\OneDrive\Bureau\GIT\Exo1PetitProgramme\Exo1PetitProgramme\obj\Debug\net10.0\ref\Exo1PetitProgramme.dll

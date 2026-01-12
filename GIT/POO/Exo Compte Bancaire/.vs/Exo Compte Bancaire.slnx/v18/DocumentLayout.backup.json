@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\desim\\OneDrive\\Bureau\\GIT\\POO\\Exo Compte Bancaire\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9F2D9C04-C58E-44EC-92EC-545C42C241B8}|Exo Compte Bancaire.csproj|c:\\users\\desim\\onedrive\\bureau\\git\\poo\\exo compte bancaire\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F2D9C04-C58E-44EC-92EC-545C42C241B8}|Exo Compte Bancaire.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F2D9C04-C58E-44EC-92EC-545C42C241B8}|Exo Compte Bancaire.csproj|c:\\users\\desim\\onedrive\\bureau\\git\\poo\\exo compte bancaire\\classes\\compteepargne.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F2D9C04-C58E-44EC-92EC-545C42C241B8}|Exo Compte Bancaire.csproj|solutionrelative:classes\\compteepargne.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F2D9C04-C58E-44EC-92EC-545C42C241B8}|Exo Compte Bancaire.csproj|c:\\users\\desim\\onedrive\\bureau\\git\\poo\\exo compte bancaire\\classes\\comptecourant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F2D9C04-C58E-44EC-92EC-545C42C241B8}|Exo Compte Bancaire.csproj|solutionrelative:classes\\comptecourant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F2D9C04-C58E-44EC-92EC-545C42C241B8}|Exo Compte Bancaire.csproj|c:\\users\\desim\\onedrive\\bureau\\git\\poo\\exo compte bancaire\\classes\\comptebancaire.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F2D9C04-C58E-44EC-92EC-545C42C241B8}|Exo Compte Bancaire.csproj|solutionrelative:classes\\comptebancaire.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F2D9C04-C58E-44EC-92EC-545C42C241B8}|Exo Compte Bancaire.csproj|c:\\users\\desim\\onedrive\\bureau\\git\\poo\\exo compte bancaire\\classes\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F2D9C04-C58E-44EC-92EC-545C42C241B8}|Exo Compte Bancaire.csproj|solutionrelative:classes\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F2D9C04-C58E-44EC-92EC-545C42C241B8}|Exo Compte Bancaire.csproj|c:\\users\\desim\\onedrive\\bureau\\git\\poo\\exo compte bancaire\\classes\\operation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F2D9C04-C58E-44EC-92EC-545C42C241B8}|Exo Compte Bancaire.csproj|solutionrelative:classes\\operation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F2D9C04-C58E-44EC-92EC-545C42C241B8}|Exo Compte Bancaire.csproj|c:\\users\\desim\\onedrive\\bureau\\git\\poo\\exo compte bancaire\\classes\\comptepayant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F2D9C04-C58E-44EC-92EC-545C42C241B8}|Exo Compte Bancaire.csproj|solutionrelative:classes\\comptepayant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CompteEpargne.cs",
+              "DocumentMoniker": "C:\\Users\\desim\\OneDrive\\Bureau\\GIT\\POO\\Exo Compte Bancaire\\Classes\\CompteEpargne.cs",
+              "RelativeDocumentMoniker": "Classes\\CompteEpargne.cs",
+              "ToolTip": "C:\\Users\\desim\\OneDrive\\Bureau\\GIT\\POO\\Exo Compte Bancaire\\Classes\\CompteEpargne.cs",
+              "RelativeToolTip": "Classes\\CompteEpargne.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwB0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T13:57:04.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CompteCourant.cs",
+              "DocumentMoniker": "C:\\Users\\desim\\OneDrive\\Bureau\\GIT\\POO\\Exo Compte Bancaire\\Classes\\CompteCourant.cs",
+              "RelativeDocumentMoniker": "Classes\\CompteCourant.cs",
+              "ToolTip": "C:\\Users\\desim\\OneDrive\\Bureau\\GIT\\POO\\Exo Compte Bancaire\\Classes\\CompteCourant.cs",
+              "RelativeToolTip": "Classes\\CompteCourant.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T13:56:45.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\desim\\OneDrive\\Bureau\\GIT\\POO\\Exo Compte Bancaire\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\desim\\OneDrive\\Bureau\\GIT\\POO\\Exo Compte Bancaire\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAgwD8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T13:40:06.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Operation.cs",
+              "DocumentMoniker": "C:\\Users\\desim\\OneDrive\\Bureau\\GIT\\POO\\Exo Compte Bancaire\\Classes\\Operation.cs",
+              "RelativeDocumentMoniker": "Classes\\Operation.cs",
+              "ToolTip": "C:\\Users\\desim\\OneDrive\\Bureau\\GIT\\POO\\Exo Compte Bancaire\\Classes\\Operation.cs",
+              "RelativeToolTip": "Classes\\Operation.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T13:41:38.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Client.cs",
+              "DocumentMoniker": "C:\\Users\\desim\\OneDrive\\Bureau\\GIT\\POO\\Exo Compte Bancaire\\Classes\\Client.cs",
+              "RelativeDocumentMoniker": "Classes\\Client.cs",
+              "ToolTip": "C:\\Users\\desim\\OneDrive\\Bureau\\GIT\\POO\\Exo Compte Bancaire\\Classes\\Client.cs",
+              "RelativeToolTip": "Classes\\Client.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAgwA0AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T13:41:02.196Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CompteBancaire.cs",
+              "DocumentMoniker": "C:\\Users\\desim\\OneDrive\\Bureau\\GIT\\POO\\Exo Compte Bancaire\\Classes\\CompteBancaire.cs",
+              "RelativeDocumentMoniker": "Classes\\CompteBancaire.cs",
+              "ToolTip": "C:\\Users\\desim\\OneDrive\\Bureau\\GIT\\POO\\Exo Compte Bancaire\\Classes\\CompteBancaire.cs",
+              "RelativeToolTip": "Classes\\CompteBancaire.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAIwCsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T13:40:51.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ComptePayant.cs",
+              "DocumentMoniker": "C:\\Users\\desim\\OneDrive\\Bureau\\GIT\\POO\\Exo Compte Bancaire\\Classes\\ComptePayant.cs",
+              "RelativeDocumentMoniker": "Classes\\ComptePayant.cs",
+              "ToolTip": "C:\\Users\\desim\\OneDrive\\Bureau\\GIT\\POO\\Exo Compte Bancaire\\Classes\\ComptePayant.cs",
+              "RelativeToolTip": "Classes\\ComptePayant.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T13:57:36.791Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

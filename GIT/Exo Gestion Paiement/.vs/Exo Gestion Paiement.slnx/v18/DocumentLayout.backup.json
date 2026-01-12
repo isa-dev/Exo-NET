@@ -1,0 +1,101 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\desim\\OneDrive\\Bureau\\GIT\\Exo Gestion Paiement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B7897E5B-6424-F899-1AF9-07C0FC6E71FA}|Exo Gestion Paiement.csproj|c:\\users\\desim\\onedrive\\bureau\\git\\exo gestion paiement\\classes\\cartedecredit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7897E5B-6424-F899-1AF9-07C0FC6E71FA}|Exo Gestion Paiement.csproj|solutionrelative:classes\\cartedecredit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7897E5B-6424-F899-1AF9-07C0FC6E71FA}|Exo Gestion Paiement.csproj|c:\\users\\desim\\onedrive\\bureau\\git\\exo gestion paiement\\classes\\paypal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7897E5B-6424-F899-1AF9-07C0FC6E71FA}|Exo Gestion Paiement.csproj|solutionrelative:classes\\paypal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7897E5B-6424-F899-1AF9-07C0FC6E71FA}|Exo Gestion Paiement.csproj|c:\\users\\desim\\onedrive\\bureau\\git\\exo gestion paiement\\classes\\ipaiement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7897E5B-6424-F899-1AF9-07C0FC6E71FA}|Exo Gestion Paiement.csproj|solutionrelative:classes\\ipaiement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7897E5B-6424-F899-1AF9-07C0FC6E71FA}|Exo Gestion Paiement.csproj|c:\\users\\desim\\onedrive\\bureau\\git\\exo gestion paiement\\classes\\gestionpaiements.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7897E5B-6424-F899-1AF9-07C0FC6E71FA}|Exo Gestion Paiement.csproj|solutionrelative:classes\\gestionpaiements.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7897E5B-6424-F899-1AF9-07C0FC6E71FA}|Exo Gestion Paiement.csproj|c:\\users\\desim\\onedrive\\bureau\\git\\exo gestion paiement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7897E5B-6424-F899-1AF9-07C0FC6E71FA}|Exo Gestion Paiement.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CarteDeCredit.cs",
+              "DocumentMoniker": "C:\\Users\\desim\\OneDrive\\Bureau\\GIT\\Exo Gestion Paiement\\Classes\\CarteDeCredit.cs",
+              "RelativeDocumentMoniker": "Classes\\CarteDeCredit.cs",
+              "ToolTip": "C:\\Users\\desim\\OneDrive\\Bureau\\GIT\\Exo Gestion Paiement\\Classes\\CarteDeCredit.cs",
+              "RelativeToolTip": "Classes\\CarteDeCredit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T14:21:22.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GestionPaiements.cs",
+              "DocumentMoniker": "C:\\Users\\desim\\OneDrive\\Bureau\\GIT\\Exo Gestion Paiement\\Classes\\GestionPaiements.cs",
+              "RelativeDocumentMoniker": "Classes\\GestionPaiements.cs",
+              "ToolTip": "C:\\Users\\desim\\OneDrive\\Bureau\\GIT\\Exo Gestion Paiement\\Classes\\GestionPaiements.cs",
+              "RelativeToolTip": "Classes\\GestionPaiements.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T15:40:22.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IPaiement.cs",
+              "DocumentMoniker": "C:\\Users\\desim\\OneDrive\\Bureau\\GIT\\Exo Gestion Paiement\\Classes\\IPaiement.cs",
+              "RelativeDocumentMoniker": "Classes\\IPaiement.cs",
+              "ToolTip": "C:\\Users\\desim\\OneDrive\\Bureau\\GIT\\Exo Gestion Paiement\\Classes\\IPaiement.cs",
+              "RelativeToolTip": "Classes\\IPaiement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T14:19:00.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Paypal.cs",
+              "DocumentMoniker": "C:\\Users\\desim\\OneDrive\\Bureau\\GIT\\Exo Gestion Paiement\\Classes\\Paypal.cs",
+              "RelativeDocumentMoniker": "Classes\\Paypal.cs",
+              "ToolTip": "C:\\Users\\desim\\OneDrive\\Bureau\\GIT\\Exo Gestion Paiement\\Classes\\Paypal.cs",
+              "RelativeToolTip": "Classes\\Paypal.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA5wBgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T14:36:01.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\desim\\OneDrive\\Bureau\\GIT\\Exo Gestion Paiement\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\desim\\OneDrive\\Bureau\\GIT\\Exo Gestion Paiement\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T14:17:40.231Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

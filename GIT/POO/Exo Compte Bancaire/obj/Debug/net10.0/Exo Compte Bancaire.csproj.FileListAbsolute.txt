@@ -1,0 +1,4 @@
+C:\Users\desim\OneDrive\Bureau\GIT\POO\Exo Compte Bancaire\obj\Debug\net10.0\Exo Compte Bancaire.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\desim\OneDrive\Bureau\GIT\POO\Exo Compte Bancaire\obj\Debug\net10.0\Exo Compte Bancaire.AssemblyInfoInputs.cache
+C:\Users\desim\OneDrive\Bureau\GIT\POO\Exo Compte Bancaire\obj\Debug\net10.0\Exo Compte Bancaire.AssemblyInfo.cs
+C:\Users\desim\OneDrive\Bureau\GIT\POO\Exo Compte Bancaire\obj\Debug\net10.0\Exo Compte Bancaire.csproj.CoreCompileInputs.cache

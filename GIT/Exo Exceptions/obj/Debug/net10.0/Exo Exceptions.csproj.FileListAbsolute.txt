@@ -1,0 +1,14 @@
+C:\Users\desim\OneDrive\Bureau\GIT\Exo Exceptions\obj\Debug\net10.0\Exo Exceptions.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\desim\OneDrive\Bureau\GIT\Exo Exceptions\obj\Debug\net10.0\Exo Exceptions.AssemblyInfoInputs.cache
+C:\Users\desim\OneDrive\Bureau\GIT\Exo Exceptions\obj\Debug\net10.0\Exo Exceptions.AssemblyInfo.cs
+C:\Users\desim\OneDrive\Bureau\GIT\Exo Exceptions\obj\Debug\net10.0\Exo Exceptions.csproj.CoreCompileInputs.cache
+C:\Users\desim\OneDrive\Bureau\GIT\Exo Exceptions\bin\Debug\net10.0\Exo Exceptions.exe
+C:\Users\desim\OneDrive\Bureau\GIT\Exo Exceptions\bin\Debug\net10.0\Exo Exceptions.deps.json
+C:\Users\desim\OneDrive\Bureau\GIT\Exo Exceptions\bin\Debug\net10.0\Exo Exceptions.runtimeconfig.json
+C:\Users\desim\OneDrive\Bureau\GIT\Exo Exceptions\bin\Debug\net10.0\Exo Exceptions.dll
+C:\Users\desim\OneDrive\Bureau\GIT\Exo Exceptions\bin\Debug\net10.0\Exo Exceptions.pdb
+C:\Users\desim\OneDrive\Bureau\GIT\Exo Exceptions\obj\Debug\net10.0\Exo Exceptions.dll
+C:\Users\desim\OneDrive\Bureau\GIT\Exo Exceptions\obj\Debug\net10.0\refint\Exo Exceptions.dll
+C:\Users\desim\OneDrive\Bureau\GIT\Exo Exceptions\obj\Debug\net10.0\Exo Exceptions.pdb
+C:\Users\desim\OneDrive\Bureau\GIT\Exo Exceptions\obj\Debug\net10.0\Exo Exceptions.genruntimeconfig.cache
+C:\Users\desim\OneDrive\Bureau\GIT\Exo Exceptions\obj\Debug\net10.0\ref\Exo Exceptions.dll
